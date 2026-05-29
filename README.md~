@@ -1,0 +1,15 @@
+# MERN Backend Setup
+
+## Project Description
+MERN Stack ka backend with secure MongoDB connection using Express.js.
+
+## Features
+- Express Server on port 5000
+- MongoDB Atlas Connection
+- Security (Helmet, CORS)
+- Proper Folder Structure
+
+## How to Run
+```bash
+npm install
+npm run dev
